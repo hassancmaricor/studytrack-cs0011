@@ -1,0 +1,12 @@
+<resources>
+    <item name="nav_home" type="id"/><item name="nav_tasks" type="id"/>
+    <item name="nav_progress" type="id"/><item name="nav_about" type="id"/>
+    <item name="add_task" type="id"/><item name="task_title" type="id"/>
+    <item name="task_course" type="id"/><item name="task_notes" type="id"/>
+    <item name="task_priority" type="id"/><item name="task_due" type="id"/>
+    <item name="save_task" type="id"/><item name="cancel_edit" type="id"/>
+    <item name="search_tasks" type="id"/><item name="filter_tasks" type="id"/>
+    <item name="sort_tasks" type="id"/><item name="task_list" type="id"/>
+    <item name="detail_edit" type="id"/><item name="detail_toggle" type="id"/>
+    <item name="detail_delete" type="id"/><item name="detail_close" type="id"/>
+</resources>
